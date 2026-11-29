@@ -1,0 +1,3 @@
+Tasks To Be Performed:
+1. Create a custom role which can view, start and stop VMs
+2. But should not be able to do anything else
